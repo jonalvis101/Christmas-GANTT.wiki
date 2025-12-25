@@ -1,0 +1,9 @@
+Jon's Christmas GANTT!!
+
+Add in the weights for your various meats into the calculator - that will then work out how many 10 minute blocks you need to cook for.
+
+Adjust the times as needed, and then colour in the associated blocks and you get a plan :) 
+
+App coming soon...
+
+[Christmas GANTT Chart.xlsx](https://github.com/user-attachments/files/24339499/Christmas.GANTT.Chart.xlsx)
